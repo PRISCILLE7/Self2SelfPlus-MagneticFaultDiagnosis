@@ -74,7 +74,7 @@ Seven states are studied: `healthy`, `aimant` (magnet), `cc` (inter-turn short c
 
 > **Note:** The results in this repository reflect refinements made to the implementation
 > after the paper's publication (e.g., corrected training procedure). Minor differences from
-> the results and figures printed in the published paper may occur.
+> the results printed in the published paper may occur.
 
 ## Citation
 

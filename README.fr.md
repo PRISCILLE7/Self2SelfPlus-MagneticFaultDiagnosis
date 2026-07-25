@@ -73,8 +73,8 @@ Sept états sont étudiés : `healthy`, `aimant`, `cc`, `demag`, `exdyn`, `mat`,
 
 > **Remarque :** Les résultats de ce dépôt reflètent des améliorations apportées à
 > l'implémentation après la publication de l'article (par exemple, correction de la procédure
-> d'entraînement). De légères différences par rapport aux résultats et figures imprimés dans
-> l'article publié peuvent apparaître.
+> d'entraînement). De légères différences par rapport aux résultats imprimés dans l'article
+> publié peuvent apparaître.
 
 ## Citation
 
