@@ -73,7 +73,8 @@ Seven states are studied: `healthy`, `aimant` (magnet), `cc` (inter-turn short c
 | usinage | 19.30        | 0.737   | 19.67        | 0.171   | 0.531      |
 
 > **Note:** The results in this repository reflect refinements made to the implementation
-> after the paper's publication.
+> after the paper's publication (e.g., modifications to the training procedure). Minor
+> differences from the results printed in the published paper may occur.
 
 ## Citation
 
