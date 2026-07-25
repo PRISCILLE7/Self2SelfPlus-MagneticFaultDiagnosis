@@ -71,6 +71,11 @@ Sept états sont étudiés : `healthy`, `aimant`, `cc`, `demag`, `exdyn`, `mat`,
 | mat     | 25.46        | 0.863   | 19.89        | 0.148   | 0.566      |
 | usinage | 19.30        | 0.737   | 19.67        | 0.171   | 0.531      |
 
+> **Remarque :** Les résultats de ce dépôt reflètent des améliorations apportées à
+> l'implémentation après la publication de l'article (par exemple, correction de la procédure
+> d'entraînement). De légères différences numériques par rapport aux tableaux imprimés dans
+> l'article publié peuvent apparaître.
+
 ## Citation
 
 Si vous utilisez ce code, merci de citer :
